@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register — Stackly Skills</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="auth">
+  <div class="auth-img"><img src="auth-register.webp" alt="Welcome to learn"></div>
+  <div class="auth-panel" style="position:relative">
+    <a href="index.html" class="a-back">←</a>
+    <div class="a-logo-m"><img src="logo-mark.webp" alt=""><br><b>STACKLY</b></div>
+    <div class="a-title">Welcome to learn..!</div>
+    <div class="pills">
+      <a href="signin.html">Login</a>
+      <a class="on" href="signup.html">Register</a>
+    </div>
+    <p class="a-note">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+    <div class="roles" data-roles>
+      <button type="button" class="role on" data-go="dashboard.html">🎓 Student</button>
+      <button type="button" class="role" data-go="admin.html">🛡 Admin</button>
+    </div>
+    <form data-form data-msg="Account created! Welcome to Stackly." data-go="dashboard.html">
+      <div class="afld"><label>Email Address</label><div class="box"><input data-v="email" required placeholder="Enter your Email Address"></div></div>
+      <div class="afld"><label>User name</label><div class="box"><input data-v="name" required placeholder="Enter your User name"></div></div>
+      <div class="afld"><label>Password</label><div class="box"><input type="password" data-v="pass" required placeholder="Enter your Password"><button type="button" class="eye">👁</button></div></div>
+      <div class="afld"><label>Confirm Password</label><div class="box"><input type="password" data-v="confirm" required placeholder="Confirm Password"><button type="button" class="eye">👁</button></div></div>
+      <div class="a-row remember"><label style="display:flex;gap:6px;align-items:center"><input type="checkbox" style="width:auto"> Remember me</label></div>
+      <button class="a-btn" type="submit" style="margin-top:8px">Register</button>
+    </form>
+    <p class="a-foot">Already have an account? <a href="signin.html">SignIn</a></p>
+  </div>
+</div>
+<script src="main.js"></script>
+</body>
+</html>
